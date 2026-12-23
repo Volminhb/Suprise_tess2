@@ -59,11 +59,16 @@
 
     <section class="letter" id="letter">
       <h2>Pour toi, Tess 💌</h2>
-      <textarea id="message" aria-label="Ton message personnel">Ma Tess,
+      <textarea id="message" aria-label="Ton message personnel">Ma Tessy,
 
-Écris ici tout ce que tu as envie de lui dire…
+Je t'aime Tessy, même si les temps n'ont pas été faciles...
+Tu es la meilleure chose qui m'est arrivée ces derniers temps...
 
-Joyeux Noël ❤️</textarea>
+Je te souhaite un très beau Noël, j'ai trop hâte de te revoir.
+Merci pour tous ces souvenirs, du fond du cœur.
+J'ai hâte aussi d'en créer d'autres avec toi ^^
+
+❤️</textarea>
       <div class="actions">
         <button id="save">Garder mon message</button>
         <button class="secondary" id="reset">Réinitialiser</button>
@@ -100,7 +105,7 @@ Joyeux Noël ❤️</textarea>
       document.getElementById('save').textContent='Message gardé ✓';
     });
     document.getElementById('reset').addEventListener('click',()=>{
-      message.value='Ma Tess,\\n\\nÉcris ici tout ce que tu as envie de lui dire…\\n\\nJoyeux Noël ❤️';
+      message.value='Ma Tessy,\\n\\nJe t\'aime Tessy, même si les temps n\'ont pas été faciles...\\nTu es la meilleure chose qui m\'est arrivée ces derniers temps...\\n\\nJe te souhaite un très beau Noël, j\'ai trop hâte de te revoir.\\nMerci pour tous ces souvenirs, du fond du cœur.\\nJ\'ai hâte aussi d\'en créer d\'autres avec toi ^^\\n\\n❤️';
       localStorage.removeItem('tess-message');
       document.getElementById('closing').classList.remove('show');
       document.getElementById('save').textContent='Garder mon message';
